@@ -7,7 +7,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | 75/100/100/91 | 100/100/100/91 |
+| Lighthouse (Accessibility) | 75/100/96/91 | 100/100/100/91 |
 | WAVE (Errors a Contrast Errors) | 10/10 | 10/10 |
 | Test klávesnicí | funguje | funguje |
 
@@ -19,6 +19,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | format obrazku | Lighthouse | 'f06d270' | 1.4.5 |
 | rozliseni obrazku | Lighthouse | 'f06d270' | 1.4.5 |
 | opraveni main fokus | kontrola 2.4.1 | '79e0076' | 2.4.1
+| neni favicon | Lighthouse | 27ee779 | ---
 
 ## Test media rules
 

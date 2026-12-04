@@ -197,6 +197,14 @@ th {
   background: var(--table-header-background);
 }
 
+@media (max-width: 50em) {
+
+  th:nth-child(3),
+  td:nth-child(3) {
+    display: none;
+  }
+}
+
 address {
   font-style: normal;
 }
